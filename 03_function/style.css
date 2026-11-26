@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; background: #f4f6f8; color: #263238; }
+.box { max-width: 700px; margin: 30px auto; background: #fff; padding: 20px 24px; border: 1px solid #dde3e8; }
+h2 { color: #145a86; font-size: 20px; }
+table { border-collapse: collapse; margin-bottom: 16px; }
+th, td { border: 1px solid #ccc; padding: 6px 12px; text-align: left; }
+th { background: #eaf2f8; }
+a { color: #145a86; }
+li { margin-bottom: 6px; }
